@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AHMED OSAMA | NEXORA STUDIO</title>
+<style>
+:root{--bg:#050816;--card:rgba(255,255,255,.06);--text:#fff;--primary:#00e5ff;--accent:#7c4dff}
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui}
+body{background:radial-gradient(circle at top,#0b1022,#050816);color:var(--text)}
+.side-actions{position:fixed;left:15px;top:50%;transform:translateY(-50%);z-index:9999}
+.side-actions a{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:28px;background:#25D366;color:#fff;box-shadow:0 0 25px rgba(37,211,102,.5);animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+header{display:flex;justify-content:space-between;padding:18px 8%;position:sticky;top:0;background:rgba(0,0,0,.4);backdrop-filter:blur(15px);border-bottom:1px solid rgba(255,255,255,.08)}
+.brand-main{font-size:30px;font-weight:900;background:linear-gradient(90deg,var(--primary),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.brand-sub{font-size:12px;letter-spacing:4px}
+.hero{display:flex;justify-content:space-between;align-items:center;padding:90px 10%;min-height:90vh;gap:40px}
+.hero-text h1{font-size:58px;background:linear-gradient(90deg,var(--primary),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-text p{margin-top:15px;line-height:2;max-width:700px}
+.btn{margin-top:20px;padding:14px 25px;border-radius:30px;border:none;cursor:pointer;font-weight:bold;background:linear-gradient(90deg,var(--primary),var(--accent))}
+.hero-img{width:420px;border-radius:20px;box-shadow:0 0 40px rgba(0,229,255,.15)}
+section{padding:90px 10%}
+h2{text-align:center;margin-bottom:40px;color:var(--primary)}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.card{width:300px;padding:22px;border-radius:16px;background:var(--card);border:1px solid rgba(255,255,255,.08);line-height:1.8}
+.about,.contact-text{max-width:1000px;margin:auto;text-align:center;line-height:2}
+.reveal{opacity:0;transform:translateY(40px);transition:1s}
+.reveal.show{opacity:1;transform:translateY(0)}
+footer{text-align:center;padding:35px;background:#040611}
+@media(max-width:992px){.hero{flex-direction:column;text-align:center}.hero-img{width:100%;max-width:550px}}
+@media(max-width:768px){.hero-text h1{font-size:38px}.card{width:100%}section{padding:70px 6%}}
+</style>
+</head>
+<body>
+
+<div class="side-actions">
+<a href="https://wa.me/201515712708" target="_blank">💬</a>
+</div>
+
+<header>
+<div>
+<div class="brand-main">AHMED OSAMA</div>
+<div class="brand-sub">NEXORA STUDIO</div>
+</div>
+</header>
+
+<section class="hero reveal">
+<div class="hero-text">
+<h1>نبني مواقع تجعل مشروعك يبدو أكبر وأكثر احترافية</h1>
+<p>
+مرحباً بك في NEXORA STUDIO بقيادة أحمد أسامة. نحن نؤمن أن الموقع الإلكتروني ليس مجرد صفحة على الإنترنت، بل هو واجهة المشروع والانطباع الأول الذي يراه العملاء. لذلك نركز على بناء مواقع حديثة وسريعة ومتجاوبة تساعد الشركات وأصحاب المشاريع على تقديم خدماتهم بصورة احترافية تعكس جودة أعمالهم وتمنحهم حضوراً رقمياً قوياً في السوق.
+</p>
+<button class="btn" onclick="window.open('https://wa.me/201515712708','_blank')">ابدأ مشروعك عبر واتساب</button>
+</div>
+<img class="hero-img" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+</section>
+
+<section class="reveal">
+<h2>من نحن</h2>
+<div class="about">
+NEXORA STUDIO هو استوديو رقمي يقوده أحمد أسامة ويهدف إلى تقديم حلول تصميم وتطوير مواقع ويب احترافية. نعمل على إنشاء مواقع تتميز بالأداء السريع والتصميم العصري وسهولة الاستخدام. هدفنا هو مساعدة الشركات ورواد الأعمال على بناء هوية رقمية قوية تمنحهم الثقة والقدرة على المنافسة في عالم الإنترنت الحديث.
+</div>
+</section>
+
+<section class="reveal">
+<h2>رؤيتنا</h2>
+<div class="about">
+نسعى إلى تحويل الأفكار إلى تجارب رقمية متكاملة من خلال تصميم مواقع حديثة تساعد المشاريع على النمو والوصول إلى جمهور أكبر. نؤمن بأن كل مشروع يستحق موقعاً احترافياً يعكس قيمته الحقيقية ويمنحه فرصة أفضل للنجاح.
+</div>
+</section>
+
+<section class="reveal">
+<h2>خدماتنا</h2>
+<div class="grid">
+<div class="card">تصميم مواقع الشركات</div>
+<div class="card">صفحات الهبوط الاحترافية</div>
+<div class="card">تصميم واجهات المستخدم UI</div>
+<div class="card">تحسين تجربة المستخدم UX</div>
+<div class="card">تطوير مواقع الأعمال</div>
+<div class="card">المتاجر الإلكترونية</div>
+<div class="card">تحسين سرعة المواقع</div>
+<div class="card">تحسين SEO</div>
+<div class="card">إعادة تصميم المواقع القديمة</div>
+<div class="card">لوحات التحكم Dashboard</div>
+<div class="card">مواقع الشركات الناشئة</div>
+<div class="card">بناء الهوية الرقمية</div>
+</div>
+</section>
+
+<section class="reveal">
+<h2>المجالات التي نخدمها</h2>
+<div class="grid">
+<div class="card">الشركات والمؤسسات</div>
+<div class="card">المطاعم والكافيهات</div>
+<div class="card">العيادات الطبية</div>
+<div class="card">العقارات</div>
+<div class="card">المتاجر الإلكترونية</div>
+<div class="card">المدارس والمنصات التعليمية</div>
+<div class="card">المكاتب القانونية</div>
+<div class="card">السياحة والسفر</div>
+<div class="card">الخدمات التقنية</div>
+<div class="card">صناع المحتوى</div>
+<div class="card">الاستشارات</div>
+<div class="card">الشركات العالمية متعددة الصفحات</div>
+</div>
+</section>
+
+<section class="reveal">
+<h2>لماذا يختارنا العملاء؟</h2>
+<div class="grid">
+<div class="card">تصميم عصري وحديث</div>
+<div class="card">متوافق مع جميع الأجهزة</div>
+<div class="card">أداء وسرعة عالية</div>
+<div class="card">تنظيم احترافي للمحتوى</div>
+<div class="card">سهولة التواصل</div>
+<div class="card">التركيز على الجودة والتفاصيل</div>
+</div>
+</section>
+
+<section class="reveal">
+<h2>مراحل العمل</h2>
+<div class="grid">
+<div class="card"><b>1.</b> دراسة المشروع وفهم الأهداف.</div>
+<div class="card"><b>2.</b> تصميم واجهة احترافية مناسبة للنشاط.</div>
+<div class="card"><b>3.</b> تطوير الموقع وتحسين الأداء.</div>
+<div class="card"><b>4.</b> تسليم المشروع جاهزاً للاستخدام.</div>
+</div>
+</section>
+
+<section class="reveal">
+<h2>الباقات</h2>
+<div class="grid">
+<div class="card"><b>Starter</b><br>$15</div>
+<div class="card"><b>Business Basic</b><br>$25</div>
+<div class="card"><b>Business Plus</b><br>$40</div>
+<div class="card"><b>Company Pro</b><br>$80</div>
+<div class="card"><b>Premium</b><br>$120</div>
+<div class="card"><b>Elite</b><br>$150</div>
+</div>
+</section>
+
+<section class="reveal">
+<h2>رسالة أحمد أسامة</h2>
+<div class="about">
+أنا أحمد أسامة، وأسعى من خلال NEXORA STUDIO إلى تقديم مواقع ويب احترافية تجمع بين الجمال والسرعة وسهولة الاستخدام. هدفي هو مساعدة أصحاب المشاريع على بناء حضور رقمي قوي يعكس جودة خدماتهم ويمنح عملاءهم تجربة مميزة منذ اللحظة الأولى.
+</div>
+</section>
+
+<section class="reveal">
+<h2>التواصل</h2>
+<div class="contact-text">
+📱 واتساب: +201515712708<br>
+📧 elhagosama78@gmail.com<br>
+📧 o492ahmed46@gmail.com<br><br>
+للاستفسارات أو طلب تنفيذ مشروع جديد يمكنك التواصل مباشرة عبر واتساب من الزر العائم.
+</div>
+</section>
+
+<footer>
+AHMED OSAMA | NEXORA STUDIO<br>
+© 2026 جميع الحقوق محفوظة
+</footer>
+
+<script>
+const items=document.querySelectorAll('.reveal');
+const obs=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show');});
+});
+items.forEach(i=>obs.observe(i));
+</script>
+</body>
+</html>
